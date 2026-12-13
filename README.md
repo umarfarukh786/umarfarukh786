@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Umarfarukh
-**Aspiring Software Engineer || Passionate about Problem Solving || DevOps Engineer || Student of Vpkbiet from India**
+**Aspiring Software Engineer || Passionate about Problem Solving || Data Science || Student of Vpkbiet from India**
 
 Email Me 👉 ✉️ **umarmirase@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
